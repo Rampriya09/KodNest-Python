@@ -2,26 +2,28 @@
 
 ## My Name
 
-Write your name.
+Rampriya
 
 ## What I Learned in Foundation Month
 
-Write at least three things you learned.
+logics and how to solve problems
+basics of python and java
+my fist code
 
 ## Why I Selected Python
 
-Write your reason in your own words.
+i selected python because it is easy to understand and its beginner friendly and used fot web development and data work. so i can get a job and keep improving.
 
 ## My Career Goal
 
-Write the role you want to achieve.
+python developer
 
 ## What I Understood Today
 
 Complete these sentences:
 
-Programming means:
+Programming means:set of instructions we give to computer to solve problems.
 
-Python is:
+Python is:simply powerful and easy to learn programming language
 
-In this track, I will learn:
+In this track, I will learn:python and how to build projects using this
